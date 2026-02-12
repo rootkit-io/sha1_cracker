@@ -5,6 +5,8 @@ use std::{
     io::{BufRead, BufReader},
 };
 
+use sha1::{Digest, Sha1};
+
 const SHA1_HEX_STRING_LENGTH: usize = 40;
 
 fn main() -> Result<(), Box<dyn Error>>{
